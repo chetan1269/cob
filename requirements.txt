@@ -1,0 +1,11 @@
+langgraph
+langchain-core
+msal
+requests
+langchain-openai
+python-dotenv
+pandas
+pdfplumber
+pymupdf4llm
+pytesseract
+Pillow
